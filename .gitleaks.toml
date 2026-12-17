@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Jetons de test"
+paths = ['''test/.*''']

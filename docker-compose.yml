@@ -1,0 +1,24 @@
+# Stack locale : application + SonarQube (analyse SAST/qualité)
+services:
+  app:
+    build: .
+    environment:
+      API_TOKEN: ${API_TOKEN:?définir API_TOKEN}
+    ports: ["3000:3000"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+
+  sonarqube:
+    image: sonarqube:10-community
+    profiles: ["sonar"]
+    ports: ["9000:9000"]
+    environment:
+      SONAR_ES_BOOTSTRAP_CHECKS_DISABLE: "true"
+    volumes:
+      - sonar_data:/opt/sonarqube/data
+      - sonar_ext:/opt/sonarqube/extensions
+
+volumes:
+  sonar_data:
+  sonar_ext:
