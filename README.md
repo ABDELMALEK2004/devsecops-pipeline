@@ -4,7 +4,7 @@ Pipeline CI/CD « shift-left » complet autour d'une API Node.js : détection de
 
 Auteur : Abdelmalek ELMANSOURI — ENSIASD, Cybersécurité et Confiance Numérique
 
-![devsecops](https://github.com/<votre-user>/devsecops-pipeline/actions/workflows/devsecops.yml/badge.svg)
+![devsecops](https://github.com/ABDELMALEK2004/devsecops-pipeline/actions/workflows/devsecops.yml/badge.svg)
 
 ## Démarrage rapide
 ```bash
